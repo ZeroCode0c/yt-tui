@@ -1,0 +1,4 @@
+# Dependencias para el descargador de multimedia
+yt-dlp>=2023.7.6
+textual>=0.29.0
+rich>=13.0.0
