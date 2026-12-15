@@ -1,0 +1,76 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "yt-tui"
+dynamic = ["version"]
+description = "Interactive terminal interface for downloading YouTube videos, playlists, audio and subtitles with yt-dlp."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "ZeroCode0c" }]
+keywords = ["youtube", "yt-dlp", "downloader", "tui", "terminal", "playlist", "mp3"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Natural Language :: English",
+    "Natural Language :: Spanish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+dependencies = [
+    "rich>=13.0",
+    "textual>=0.47",
+    "yt-dlp>=2024.1.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "babel>=2.14",
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/ZeroCode0c/yt-tui"
+Issues = "https://github.com/ZeroCode0c/yt-tui/issues"
+Changelog = "https://github.com/ZeroCode0c/yt-tui/blob/main/CHANGELOG.md"
+
+[project.scripts]
+yt-tui = "yt_tui.cli:main"
+
+[tool.hatch.version]
+path = "src/yt_tui/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/yt_tui"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/yt_tui", "tests", "README*.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "N", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # emojis and typographic characters in UI strings
+
+[tool.ruff.lint.per-file-ignores]
+"docs/screenshots.py" = ["E501"]  # inline HTML/CSS for the screenshot page

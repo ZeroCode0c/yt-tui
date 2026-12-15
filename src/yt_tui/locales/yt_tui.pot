@@ -1,0 +1,568 @@
+# Translations template for yt-tui.
+# Copyright (C) 2026 yt-tui contributors
+# This file is distributed under the same license as the yt-tui project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: yt-tui 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/ZeroCode0c/yt-tui/issues\n"
+"POT-Creation-Date: 2026-12-15 13:23-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: src/yt_tui/app.py:61
+msgid "Single video"
+msgstr ""
+
+#: src/yt_tui/app.py:62
+msgid "Video from a playlist (this video only)"
+msgstr ""
+
+#: src/yt_tui/app.py:63
+msgid "Whole playlist (all videos)"
+msgstr ""
+
+#: src/yt_tui/app.py:64
+msgid "Unknown type"
+msgstr ""
+
+#: src/yt_tui/app.py:76
+msgid "Enter URLs"
+msgstr ""
+
+#: src/yt_tui/app.py:77
+msgid "Paste one YouTube URL per line and press Enter on an empty line to finish."
+msgstr ""
+
+#: src/yt_tui/app.py:78
+msgid "Supported URLs:"
+msgstr ""
+
+#: src/yt_tui/app.py:85
+#, python-brace-format
+msgid "URL {number}: "
+msgstr ""
+
+#: src/yt_tui/app.py:89
+msgid "The URL must start with http:// or https://"
+msgstr ""
+
+#: src/yt_tui/app.py:91
+msgid "Only YouTube URLs are supported."
+msgstr ""
+
+#: src/yt_tui/app.py:96
+msgid "No URLs were entered."
+msgstr ""
+
+#: src/yt_tui/app.py:107
+msgid "What do you want to download?"
+msgstr ""
+
+#: src/yt_tui/app.py:109
+msgid "Video"
+msgstr ""
+
+#: src/yt_tui/app.py:110 src/yt_tui/core/formats.py:155
+msgid "Audio only (MP3)"
+msgstr ""
+
+#: src/yt_tui/app.py:113 src/yt_tui/app.py:410
+msgid "Video with embedded subtitles"
+msgstr ""
+
+#: src/yt_tui/app.py:117 src/yt_tui/app.py:411
+msgid "Video and separate subtitle files"
+msgstr ""
+
+#: src/yt_tui/app.py:119 src/yt_tui/app.py:412
+msgid "Subtitles only"
+msgstr ""
+
+#: src/yt_tui/app.py:128
+msgid "Subtitle language"
+msgstr ""
+
+#: src/yt_tui/app.py:130
+msgid "English"
+msgstr ""
+
+#: src/yt_tui/app.py:131
+msgid "Spanish"
+msgstr ""
+
+#: src/yt_tui/app.py:132
+msgid "English and Spanish"
+msgstr ""
+
+#: src/yt_tui/app.py:133
+msgid "All available languages"
+msgstr ""
+
+#: src/yt_tui/app.py:142
+msgid "Checking available formats..."
+msgstr ""
+
+#: src/yt_tui/app.py:146
+msgid "Select the quality"
+msgstr ""
+
+#: src/yt_tui/app.py:159
+msgid "Videos folder"
+msgstr ""
+
+#: src/yt_tui/app.py:160
+msgid "Music folder"
+msgstr ""
+
+#: src/yt_tui/app.py:161
+msgid "Downloads folder"
+msgstr ""
+
+#: src/yt_tui/app.py:164
+#, python-brace-format
+msgid "Current directory ({path})"
+msgstr ""
+
+#: src/yt_tui/app.py:173
+msgid "Another location..."
+msgstr ""
+
+#: src/yt_tui/app.py:175
+msgid "Where should the downloads be saved?"
+msgstr ""
+
+#: src/yt_tui/app.py:180
+msgid "Custom directory"
+msgstr ""
+
+#: src/yt_tui/app.py:181
+msgid "Directory path: "
+msgstr ""
+
+#: src/yt_tui/app.py:183
+msgid "No path entered."
+msgstr ""
+
+#: src/yt_tui/app.py:186
+msgid "The directory does not exist. Create it?"
+msgstr ""
+
+#: src/yt_tui/app.py:192
+#, python-brace-format
+msgid "Could not create the directory {path}: {error}"
+msgstr ""
+
+#: src/yt_tui/app.py:202
+msgid "Download cancelled by the user."
+msgstr ""
+
+#: src/yt_tui/app.py:211 src/yt_tui/app.py:439
+msgid "Download videos"
+msgstr ""
+
+#: src/yt_tui/app.py:212
+msgid "Download one or more videos and playlists at once."
+msgstr ""
+
+#: src/yt_tui/app.py:213
+msgid "Each URL is handled according to its type."
+msgstr ""
+
+#: src/yt_tui/app.py:221
+#, python-brace-format
+msgid "{count} URL collected"
+msgid_plural "{count} URLs collected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/yt_tui/app.py:232
+msgid "Playlists may contain many videos."
+msgstr ""
+
+#: src/yt_tui/app.py:233
+msgid "Use \"Download a playlist\" from the main menu to select specific items."
+msgstr ""
+
+#: src/yt_tui/app.py:236 src/yt_tui/app.py:297
+msgid "Continue?"
+msgstr ""
+
+#: src/yt_tui/app.py:255
+msgid "Which part of the playlist should be downloaded?"
+msgstr ""
+
+#: src/yt_tui/app.py:257
+msgid "The whole playlist"
+msgstr ""
+
+#: src/yt_tui/app.py:258
+msgid "Specific items"
+msgstr ""
+
+#: src/yt_tui/app.py:264
+msgid "Playlist items"
+msgstr ""
+
+#: src/yt_tui/app.py:265 src/yt_tui/app.py:280
+msgid "Examples:"
+msgstr ""
+
+#: src/yt_tui/app.py:266
+msgid "items 1 to 10"
+msgstr ""
+
+#: src/yt_tui/app.py:267
+msgid "items 5, 8 and 12"
+msgstr ""
+
+#: src/yt_tui/app.py:268
+msgid "items 1 to 5 and item 10"
+msgstr ""
+
+#: src/yt_tui/app.py:269
+msgid "every second item from 1 to 10"
+msgstr ""
+
+#: src/yt_tui/app.py:271
+msgid "Items: "
+msgstr ""
+
+#: src/yt_tui/app.py:273
+msgid "No items entered; the whole playlist will be downloaded."
+msgstr ""
+
+#: src/yt_tui/app.py:278 src/yt_tui/app.py:440
+msgid "Download a playlist"
+msgstr ""
+
+#: src/yt_tui/app.py:279
+msgid "Download every video of a YouTube playlist, or only some of them."
+msgstr ""
+
+#: src/yt_tui/app.py:285
+msgid "Playlist URL: "
+msgstr ""
+
+#: src/yt_tui/app.py:289
+msgid "The URL does not belong to YouTube."
+msgstr ""
+
+#: src/yt_tui/app.py:295
+msgid "This URL points to a video inside a playlist."
+msgstr ""
+
+#: src/yt_tui/app.py:296
+msgid "The whole playlist will be downloaded, not just this video."
+msgstr ""
+
+#: src/yt_tui/app.py:300
+msgid "This URL does not look like a playlist."
+msgstr ""
+
+#: src/yt_tui/app.py:301
+msgid "Try to download it as a playlist anyway?"
+msgstr ""
+
+#: src/yt_tui/app.py:319
+#, python-brace-format
+msgid "(items: {items})"
+msgstr ""
+
+#: src/yt_tui/app.py:327 src/yt_tui/app.py:441
+msgid "Quick audio download (MP3)"
+msgstr ""
+
+#: src/yt_tui/app.py:328
+msgid "Download only the audio track as a high-quality MP3 file."
+msgstr ""
+
+#: src/yt_tui/app.py:350 src/yt_tui/app.py:368
+msgid "Browser cookies"
+msgstr ""
+
+#: src/yt_tui/app.py:353
+msgid ""
+"Using the cookies of a browser where you are signed in to YouTube allows downloading age-"
+"restricted or members-only content and helps avoid \"Sign in to confirm you're not a bot\" "
+"errors."
+msgstr ""
+
+#: src/yt_tui/app.py:359
+#, python-brace-format
+msgid "Current setting: {value}"
+msgstr ""
+
+#: src/yt_tui/app.py:359
+msgid "disabled"
+msgstr ""
+
+#: src/yt_tui/app.py:362
+msgid "Disable cookies"
+msgstr ""
+
+#: src/yt_tui/app.py:363
+msgid "Which browser should cookies be read from?"
+msgstr ""
+
+#: src/yt_tui/app.py:370
+#, python-brace-format
+msgid "Cookies will be read from {browser}."
+msgstr ""
+
+#: src/yt_tui/app.py:371
+msgid "If yt-dlp cannot read them, close the browser and try again."
+msgstr ""
+
+#: src/yt_tui/app.py:373
+msgid "Browser cookies disabled."
+msgstr ""
+
+#: src/yt_tui/app.py:378
+msgid "Parallel downloads"
+msgstr ""
+
+#: src/yt_tui/app.py:379
+msgid "Several videos or playlists can be downloaded at the same time."
+msgstr ""
+
+#: src/yt_tui/app.py:380
+msgid "A high value may saturate your connection or trigger YouTube rate limits."
+msgstr ""
+
+#: src/yt_tui/app.py:382
+#, python-brace-format
+msgid "Current value: {value}"
+msgstr ""
+
+#: src/yt_tui/app.py:387
+#, python-brace-format
+msgid "{count} download at a time"
+msgid_plural "{count} downloads at a time"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/yt_tui/app.py:393
+msgid "How many downloads should run at the same time?"
+msgstr ""
+
+#: src/yt_tui/app.py:399 src/yt_tui/app.py:455
+msgid "Help"
+msgstr ""
+
+#: src/yt_tui/app.py:401
+msgid "Supported URLs"
+msgstr ""
+
+#: src/yt_tui/app.py:406
+msgid "Formats"
+msgstr ""
+
+#: src/yt_tui/app.py:408
+msgid "Video in the best available quality or a specific resolution"
+msgstr ""
+
+#: src/yt_tui/app.py:409
+msgid "Audio only, as a high-quality MP3 file"
+msgstr ""
+
+#: src/yt_tui/app.py:416
+msgid "Tips"
+msgstr ""
+
+#: src/yt_tui/app.py:418
+msgid "For large playlists, download a range of items."
+msgstr ""
+
+#: src/yt_tui/app.py:419
+msgid "Automatic subtitles are not available for every video."
+msgstr ""
+
+#: src/yt_tui/app.py:420
+msgid "Enable browser cookies if YouTube asks you to sign in."
+msgstr ""
+
+#: src/yt_tui/app.py:421
+msgid "Press Ctrl+C during a download to cancel it."
+msgstr ""
+
+#: src/yt_tui/app.py:425
+msgid "Requirements"
+msgstr ""
+
+#: src/yt_tui/app.py:426
+msgid "FFmpeg, to merge video and audio streams and to convert audio to MP3"
+msgstr ""
+
+#: src/yt_tui/app.py:427
+msgid "Write permission in the destination directory"
+msgstr ""
+
+#: src/yt_tui/app.py:446
+#, python-brace-format
+msgid "Browser cookies: {browser}"
+msgstr ""
+
+#: src/yt_tui/app.py:448
+msgid "Browser cookies: disabled"
+msgstr ""
+
+#: src/yt_tui/app.py:453 src/yt_tui/core/downloader.py:249
+#, python-brace-format
+msgid "Parallel downloads: {count}"
+msgstr ""
+
+#: src/yt_tui/app.py:456
+msgid "Quit"
+msgstr ""
+
+#: src/yt_tui/app.py:458
+msgid "What do you want to do?"
+msgstr ""
+
+#: src/yt_tui/app.py:477
+msgid "Operation cancelled."
+msgstr ""
+
+#: src/yt_tui/cli.py:19
+msgid ""
+"Interactive terminal interface for downloading YouTube videos, playlists, audio and subtitles "
+"with yt-dlp."
+msgstr ""
+
+#: src/yt_tui/cli.py:26
+msgid "interface language (e.g. en, es); defaults to the system locale"
+msgstr ""
+
+#: src/yt_tui/cli.py:44
+msgid "Error: yt-dlp is not installed. Install it with: pip install yt-dlp"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:156
+msgid "Cancelling running downloads..."
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:172
+#, python-brace-format
+msgid "Playlist: {url}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:214
+#, python-brace-format
+msgid "Could not start yt-dlp: {error}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:245
+msgid "Starting downloads"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:246
+#, python-brace-format
+msgid "Items: {count}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:247
+#, python-brace-format
+msgid "Playlists: {count}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:248
+#, python-brace-format
+msgid "Single videos: {count}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:250
+#, python-brace-format
+msgid "Destination: {path}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:251
+#, python-brace-format
+msgid "Format: {format}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:256
+msgid "Summary"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:260
+#, python-brace-format
+msgid "{count} download succeeded"
+msgid_plural "{count} downloads succeeded"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/yt_tui/core/downloader.py:269
+#, python-brace-format
+msgid "{count} download failed"
+msgid_plural "{count} downloads failed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/yt_tui/core/downloader.py:275
+#, python-brace-format
+msgid "Total time: {duration}"
+msgstr ""
+
+#: src/yt_tui/core/downloader.py:278
+#, python-brace-format
+msgid "Files saved to: {path}"
+msgstr ""
+
+#: src/yt_tui/core/formats.py:55 src/yt_tui/core/formats.py:151
+msgid "Best available quality"
+msgstr ""
+
+#: src/yt_tui/core/formats.py:157
+#, python-brace-format
+msgid "Video, {quality}"
+msgstr ""
+
+#: src/yt_tui/core/formats.py:159
+#, python-brace-format
+msgid "Video, {quality}, embedded subtitles ({languages})"
+msgstr ""
+
+#: src/yt_tui/core/formats.py:163
+#, python-brace-format
+msgid "Video, {quality}, separate subtitles ({languages})"
+msgstr ""
+
+#: src/yt_tui/core/formats.py:166
+#, python-brace-format
+msgid "Subtitles only ({languages})"
+msgstr ""
+
+#. Translators: short and long forms of "yes" accepted in yes/no prompts.
+#: src/yt_tui/ui/console.py:63
+msgid "y"
+msgstr ""
+
+#: src/yt_tui/ui/console.py:63
+msgid "yes"
+msgstr ""
+
+#. Translators: hint shown after a yes/no question; the default is "no".
+#: src/yt_tui/ui/console.py:65
+msgid "[y/N]"
+msgstr ""
+
+#: src/yt_tui/ui/console.py:79
+msgid "Press Enter to continue..."
+msgstr ""
+
+#: src/yt_tui/ui/menu.py:59
+msgid "↑/↓ Move • Enter Select • Esc Back"
+msgstr ""
+
+#: src/yt_tui/ui/menu.py:93
+msgid "Back"
+msgstr ""
+
