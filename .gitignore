@@ -29,3 +29,5 @@ Thumbs.db
 # Backups
 *.bak
 *.hm-bak
+result
+result-*

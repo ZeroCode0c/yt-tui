@@ -67,6 +67,10 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install .
 ```
 
+With Nix (flake; FFmpeg included): `nix run github:ZeroCode0c/yt-tui`, or add
+`inputs.yt-tui.url = "github:ZeroCode0c/yt-tui"` and install
+`yt-tui.packages.${system}.default`.
+
 ## Usage
 
 ```sh
